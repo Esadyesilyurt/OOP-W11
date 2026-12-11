@@ -1,7 +1,7 @@
 # Fruit Collector
 
 A simple 3D collecting game. The player is a cube that moves with WASD / arrow keys.
-Red obstacles take energy away, fruits give energy back. When energy reaches 0, the player stops.
+Obstacles (cubes) take energy away, fruits (spheres) give energy back. When energy reaches 0, the player stops.
 
 ## Roles
 - **Main character** = `Player` (cube controlled with the keyboard)
@@ -10,7 +10,6 @@ Red obstacles take energy away, fruits give energy back. When energy reaches 0, 
 - **Increases it** = `Fruit`
 - **Data class** = `Collectible(name, points)`, created with `new` in `Fruit`
 
-## Scene setup
-- Player: Cube + `Player` script + Rigidbody (Use Gravity off, Is Kinematic on)
-- Obstacle: Cube + `Obstacle` script, Collider with **Is Trigger** on
-- Fruit: Sphere + `Fruit` script, Collider with **Is Trigger** on
+## How to run
+Open the project in Unity, open `Assets/Scenes/Main.unity` and press Play.
+Energy changes are shown in the Console.
