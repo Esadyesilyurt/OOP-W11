@@ -1,26 +1,20 @@
 using UnityEngine;
 
-// Increases the player's energy, then disappears.
-public class Fruit : MonoBehaviour
+// Increases the player's energy.
+public class Fruit : Interactable
 {
     [SerializeField] private string fruitName = "Apple";
-    [SerializeField] private int points = 15;
 
     private Collectible collectible;
 
     void Start()
     {
-        collectible = new Collectible(fruitName, points);
+        collectible = new Collectible(fruitName, amount);
     }
 
-    void OnTriggerEnter(Collider other)
+    protected override void Apply(Player player)
     {
-        Player player = other.GetComponent<Player>();
-        if (player != null)
-        {
-            player.Energy += collectible.Points;
-            Debug.Log(collectible.Name + " eaten! Energy: " + player.Energy);
-            Destroy(gameObject);
-        }
+        base.Apply(player);
+        player.Energy += collectible.Points;
     }
 }
