@@ -5,7 +5,7 @@ Obstacles (cubes) take energy away, fruits (spheres) give energy and score, the 
 Collect all fruits to win. If energy reaches 0, the game is over.
 
 ## How to run
-Open the project in Unity, open `Assets/Scenes/Main.unity` and press Play.
+Open the project in Unity 6 (6000.4.0f1), open `Assets/Scenes/Main.unity` and press Play.
 Energy and score are shown at the top left of the screen.
 
 ## OOP MAP
@@ -21,7 +21,7 @@ Energy and score are shown at the top left of the screen.
 | 3 | Child classes | `Obstacle.cs`, `Fruit.cs`, `Battery.cs` | Inheritance |
 | 3 | Protected field for children | `Interactable.amount` | `protected` |
 | 4 | Virtual / override | `Interactable.GetInfo()` is `virtual`, overridden in `Obstacle`, `Fruit`, `Battery` (they call `base.GetInfo()`) | Polymorphism, `base` |
-| 4 | Called through an array of the base type | `GameManager.cs` → `Interactable[] items`, `foreach` calls `item.GetInfo()` | Polymorphism |
+| 4 | Called through an array of the base type | `GameManager.cs` → `Interactable[] items` (set in the Inspector), `foreach` calls `item.GetInfo()` | Polymorphism |
 | 5 | Abstract class + abstract method | `Interactable` is `abstract`, `protected abstract void Apply(Player player)` overridden in all 3 children | Abstraction |
 | 5 | Interface used in 2+ classes | `IDescribable.cs` → implemented by `Player` and `Interactable` (and its children) | Interface |
 | 6 | At least 6 own classes, each with one job | `Player`, `Collectible`, `Interactable`, `Obstacle`, `Fruit`, `Battery`, `GameManager`, `GameUI` + `IDescribable` | Single responsibility |
