@@ -1,7 +1,7 @@
 using UnityEngine;
 
-// Base class for everything the player can touch.
-public class Interactable : MonoBehaviour
+// Abstract base class for everything the player can touch.
+public abstract class Interactable : MonoBehaviour, IDescribable
 {
     [SerializeField] protected int amount = 10;
 
@@ -12,18 +12,17 @@ public class Interactable : MonoBehaviour
         if (player != null)
         {
             Apply(player);
-            Debug.Log("Energy: " + player.Energy);
-
-            if (!player.IsAlive)
-                Debug.Log("Game Over");
-
+            Debug.Log("Touched " + GetInfo() + " | " + player.GetInfo());
             Destroy(gameObject);
         }
     }
 
-    // Children override this to say what happens.
-    protected virtual void Apply(Player player)
+    // Every child must say what happens on touch.
+    protected abstract void Apply(Player player);
+
+    // Children can change this text.
+    public virtual string GetInfo()
     {
-        Debug.Log("Player touched " + gameObject.name);
+        return gameObject.name;
     }
 }

@@ -3,7 +3,11 @@ public class Obstacle : Interactable
 {
     protected override void Apply(Player player)
     {
-        base.Apply(player);
         player.Energy -= amount;
+    }
+
+    public override string GetInfo()
+    {
+        return base.GetInfo() + ": -" + amount + " energy";
     }
 }

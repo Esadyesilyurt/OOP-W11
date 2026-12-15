@@ -1,6 +1,6 @@
 using UnityEngine;
 
-// Increases the player's energy.
+// Increases the player's energy and score.
 public class Fruit : Interactable
 {
     [SerializeField] private string fruitName = "Apple";
@@ -14,7 +14,12 @@ public class Fruit : Interactable
 
     protected override void Apply(Player player)
     {
-        base.Apply(player);
         player.Energy += collectible.Points;
+        player.Score += collectible.Points;
+    }
+
+    public override string GetInfo()
+    {
+        return base.GetInfo() + ": +" + amount + " energy";
     }
 }
