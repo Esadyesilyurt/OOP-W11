@@ -1,5 +1,18 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!104 &2
+RenderSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 10
+  m_Fog: 0
+  m_AmbientSkyColor: {r: 0.4, g: 0.4, b: 0.45, a: 1}
+  m_AmbientEquatorColor: {r: 0.4, g: 0.4, b: 0.4, a: 1}
+  m_AmbientGroundColor: {r: 0.3, g: 0.3, b: 0.3, a: 1}
+  m_AmbientIntensity: 1
+  m_AmbientMode: 3
+  m_SkyboxMaterial: {fileID: 0}
+  m_DefaultReflectionMode: 0
+  m_ReflectionIntensity: 0.5
 --- !u!1 &1001
 GameObject:
   m_ObjectHideFlags: 0
@@ -17,7 +30,7 @@ Transform:
   m_ObjectHideFlags: 0
   m_GameObject: {fileID: 1001}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.4226, y: 0, z: 0, w: 0.9063}
+  m_LocalRotation: {x: 0.42261827, y: 0, z: 0, w: 0.9063078}
   m_LocalPosition: {x: 0, y: 10, z: -8}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
@@ -28,8 +41,8 @@ Camera:
   m_GameObject: {fileID: 1001}
   m_Enabled: 1
   serializedVersion: 2
-  m_ClearFlags: 1
-  m_BackGroundColor: {r: 0.19, g: 0.3, b: 0.47, a: 0}
+  m_ClearFlags: 2
+  m_BackGroundColor: {r: 0.19, g: 0.3, b: 0.47, a: 1}
   m_NormalizedViewPortRect:
     serializedVersion: 2
     x: 0
@@ -66,7 +79,7 @@ Transform:
   m_ObjectHideFlags: 0
   m_GameObject: {fileID: 1005}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.4082, y: -0.2345, z: 0.1093, w: 0.8754}
+  m_LocalRotation: {x: 0.40821788, y: -0.23456968, z: 0.10938163, w: 0.8754261}
   m_LocalPosition: {x: 0, y: 3, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
@@ -118,7 +131,7 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_Materials:
-  - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 2100000, guid: 5b6c7d8e9fa0b1c2d3e4f5a6b7c8d9e0, type: 2}
 --- !u!1 &1012
 GameObject:
   m_ObjectHideFlags: 0
@@ -157,7 +170,7 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_Materials:
-  - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 2100000, guid: 6c7d8e9fa0b1c2d3e4f5a6b7c8d9e0f1, type: 2}
 --- !u!65 &1016
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -229,7 +242,7 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_Materials:
-  - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 2100000, guid: 7d8e9fa0b1c2d3e4f5a6b7c8d9e0f1a2, type: 2}
 --- !u!65 &1023
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -286,7 +299,7 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_Materials:
-  - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 2100000, guid: 7d8e9fa0b1c2d3e4f5a6b7c8d9e0f1a2, type: 2}
 --- !u!65 &1029
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -343,7 +356,7 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_Materials:
-  - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 2100000, guid: 7d8e9fa0b1c2d3e4f5a6b7c8d9e0f1a2, type: 2}
 --- !u!65 &1035
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -400,7 +413,7 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_Materials:
-  - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 2100000, guid: 8e9fa0b1c2d3e4f5a6b7c8d9e0f1a2b3, type: 2}
 --- !u!135 &1041
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -458,7 +471,7 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_Materials:
-  - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 2100000, guid: 8e9fa0b1c2d3e4f5a6b7c8d9e0f1a2b3, type: 2}
 --- !u!135 &1047
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -516,7 +529,7 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_Materials:
-  - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 2100000, guid: 8e9fa0b1c2d3e4f5a6b7c8d9e0f1a2b3, type: 2}
 --- !u!135 &1053
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -574,7 +587,7 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_Materials:
-  - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 2100000, guid: 9fa0b1c2d3e4f5a6b7c8d9e0f1a2b3c4, type: 2}
 --- !u!65 &1059
 BoxCollider:
   m_ObjectHideFlags: 0
