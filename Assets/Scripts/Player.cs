@@ -23,6 +23,11 @@ public class Player : MonoBehaviour
         }
     }
 
+    public int MaxEnergy
+    {
+        get { return maxEnergy; }
+    }
+
     // Calculated property (get only).
     public bool IsAlive
     {
