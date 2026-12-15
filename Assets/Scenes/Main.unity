@@ -625,6 +625,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3a4b5c6d7e8f90a1b2c3d4e5f6071829, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  items: 
+  - {fileID: 1024}
+  - {fileID: 1030}
+  - {fileID: 1036}
+  - {fileID: 1042}
+  - {fileID: 1048}
+  - {fileID: 1054}
+  - {fileID: 1060}
 --- !u!114 &1064
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -634,3 +642,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4b5c6d7e8f90a1b2c3d4e5f60718293a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  player: {fileID: 1018}
+  gameManager: {fileID: 1063}
